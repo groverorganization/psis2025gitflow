@@ -17,6 +17,12 @@ menu{
 
 li{
     list-style: none;
-    cursor: pointer;
+    
     color: white;
+}
+
+li:hover{
+    color: #ff6347;
+    transition: 0.3s;
+    cursor: pointer;
 }
