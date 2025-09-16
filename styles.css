@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+menu{
+    background-color: #333;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 60px;
+    
+}
+
+li{
+    list-style: none;
+    
+    color: white;
+}
+
+li:hover{
+    color: #ff6347;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+section{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 60px - 40px);
+    background-color: #f4f4f4;
+}
